@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.zip
+*.tar
+*.gz
+*.safetensors
+data/
+datasets/
+checkpoints/
+credentials/
+kaggle.json

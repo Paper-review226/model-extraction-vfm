@@ -1,0 +1,5 @@
+metric,comparisons,significant_paired_t,significant_exact
+effective_accuracy_pct,72,24,0
+request_acceptance_pct,72,24,0
+served_accuracy_pct,72,0,0
+unaffected_sessions_pct,72,48,0

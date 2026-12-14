@@ -1,0 +1,5 @@
+correction_family,comparisons,number_of_families,significant_paired_t,diagnostic_only
+Global family,432,1,144,True
+Separate outcome families,432,6,240,True
+Separate policy families,432,3,144,True
+Separate outcome-policy families,432,18,240,True

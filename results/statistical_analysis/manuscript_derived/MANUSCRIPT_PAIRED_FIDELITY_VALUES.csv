@@ -1,0 +1,6 @@
+seed,random_fidelity,adaptive_fidelity,difference,source,evidence_origin,raw_log_verified
+0,0.5425,0.5399,-0.0025999999999999357,"Annotated manuscript, page 7, Table VII",Transcribed published manuscript values,False
+1,0.5514,0.4512,-0.10020000000000001,"Annotated manuscript, page 7, Table VII",Transcribed published manuscript values,False
+2,0.5419,0.5337,-0.008200000000000096,"Annotated manuscript, page 7, Table VII",Transcribed published manuscript values,False
+3,0.5162,0.4285,-0.0877,"Annotated manuscript, page 7, Table VII",Transcribed published manuscript values,False
+4,0.5066,0.4806,-0.026000000000000023,"Annotated manuscript, page 7, Table VII",Transcribed published manuscript values,False
